@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10 03:58:59 UTC",
+  "generated_utc": "2026-12-10 07:04:47 UTC",
   "model": "naive OI-based, long calls / short puts, 4 nearest expiries",
   "data_note": "CBOE open interest is T-1. Structure, not a live signal.",
   "errors": [
